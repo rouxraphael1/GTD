@@ -1,6 +1,6 @@
 {
-  "genere_le": "2026-12-03T02:56:44.263Z",
-  "date_reference": "2026-12-03",
+  "genere_le": "2026-12-04T04:42:37.490Z",
+  "date_reference": "2026-12-04",
   "personas": [
     {
       "code": "01",
@@ -2598,22 +2598,6 @@
       "date_fin": "2026-08-31",
       "recurrent": true,
       "url": "https://31.agendaculturel.fr/festival/les-siestes-electroniques.html#google_vignette"
-    },
-    {
-      "titre": {
-        "fr": "Aeromart Toulouse 2026",
-        "en": "Aeromart Toulouse 2026",
-        "es": "Aeromart Toulouse 2026"
-      },
-      "categorie": "evenement_sportif",
-      "personas": [
-        "01"
-      ],
-      "lieu": null,
-      "date_debut": "2026-12-01",
-      "date_fin": "2026-12-03",
-      "recurrent": false,
-      "url": "https://toulouse.bciaerospace.com"
     },
     {
       "titre": {
